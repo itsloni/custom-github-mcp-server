@@ -1,0 +1,19 @@
+version: 2
+name: custom
+displayName: Custom MCP Servers
+registry:
+  my-github-mcp:
+    description: List your GitHub repositories, list open issues, and create a new issue.
+    title: My GitHub MCP
+    type: server
+    image: my-github-mcp:latest
+    secrets:
+      - name: my-github-mcp.GITHUB_TOKEN
+        env: GITHUB_TOKEN
+        example: your_github_personal_access_token
+    tools:
+      - name: list_repositories
+      - name: list_issues
+      - name: create_issue
+    prompts: 0
+    resources: {}

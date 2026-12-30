@@ -1,0 +1,3 @@
+# Copy this file to .env and replace the placeholder with a GitHub personal access token.
+# The token needs access to the repositories you want to list and permission to read and create issues.
+GITHUB_TOKEN=your_github_personal_access_token
